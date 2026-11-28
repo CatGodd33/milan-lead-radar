@@ -687,6 +687,46 @@
     ]
   },
   {
+    "id": "01d8b995625da5a6",
+    "name": "seconda sede che fa brunch)",
+    "category": "Ristorante",
+    "score": 75,
+    "published": "2026-11-26",
+    "article_age_days": 2,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-11-28T22:47:14+00:00",
+    "source": "MilanoToday",
+    "title": "A Milano esiste una pizzeria che sembra un bistrot parigino (ora apre una seconda sede che fa brunch) - MilanoToday",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYnJLQUVWa0VWaTRUbkFvZnhHMjdxUXRfWkp0UVc2UkNPNjFBcmNZcEFBTTVHRlZoNU1NbFctbGZSQnozbUJMaDlFempZNkhrd19rX3ZzOXZIMDRITktwTjJxRmctZllxakpBXzQtSFRfN2o2aDBScGxIZ0ZTblNNZHNSdjRMbHVtaEVuVDdfdEE?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "menú QR + fidelización digital",
+    "matched_services": [
+      "menú QR",
+      "web y reservas",
+      "fidelización digital"
+    ],
+    "opener": "He visto que seconda sede che fa brunch) acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para menú QR",
+      "encaje comercial alto para web y reservas"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil"
+    ]
+  },
+  {
     "id": "e8cae2f3d873d818",
     "name": "LegisLAB con MediaWorld nella nuova apertura di Piazza",
     "category": "Otro negocio local",
