@@ -158,8 +158,8 @@
     "title": "I Fruttini arrivano a Milano",
     "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
     "address": "Via Mercato 30, Milano",
-    "lat": 45.4719812,
-    "lon": 9.1839534,
+    "lat": 45.4712024,
+    "lon": 9.1842134,
     "emails": [],
     "phones": [],
     "instagram": [
@@ -628,8 +628,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4502387,
-    "lon": 9.1996247,
+    "lat": 45.4490086,
+    "lon": 9.2000489,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -5045,6 +5045,45 @@
     ]
   },
   {
+    "id": "3227223adcc52d88",
+    "name": "quindicesima edizione al Teatro Dal Verme",
+    "category": "Otro negocio local",
+    "score": 50,
+    "published": "2026-11-23",
+    "article_age_days": 6,
+    "opening_age_days": 6,
+    "opening_recency": "apertura asociada a la noticia reciente",
+    "opening_confidence": "media",
+    "found_at": "2026-11-29T23:08:04+00:00",
+    "source": "Logos News",
+    "title": "BookCity Milano 2026, Colson Whitehead inaugura la quindicesima edizione al Teatro Dal Verme - Logos News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUTA4dmN4WXRhWm05S0w4Tm80a3h4RkJqMmVScmR5S1dPY2xhVVVLeUNsTUg5Nnk0WkltV25rSUNfYlZSM2JYajlCRkpyRlZnaC00LUh5V2tGcXJuZEpnTWluMXFKNjlNX04waFhkai1VWFhWT0ZtMjhLUEZNS29OQklsTjQtaUpOSWZ3SF9sNE5fRHJBYlE4N3pnVndkcVo0bUZuR0xBaUtaaUs3c2FZSW5hcjVQSE0?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que quindicesima edizione al Teatro Dal Verme es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia de las últimas dos semanas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional",
+      "apertura asociada a la noticia reciente"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "noticia demasiado antigua",
+      "sector sin encaje claro"
+    ]
+  },
+  {
     "id": "24aa29c2cce54edb",
     "name": "cabina primaria Comasina",
     "category": "Otro negocio local",
@@ -5321,6 +5360,45 @@
       "señal explícita de apertura"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "9f394d058cbe0e00",
+    "name": "nuovo store a Milano",
+    "category": "Otro negocio local",
+    "score": 48,
+    "published": "2026-11-25",
+    "article_age_days": 4,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-11-29T23:08:04+00:00",
+    "source": "FashionUnited",
+    "title": "Woolrich apre un nuovo store a Milano - FashionUnited",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWGJZeEZGMXBYcmNNN0drU3pDS0E2UFZJbW93RWdNV29uN3hSTkVhbHluQWZUWEkyQlQyVzcyc1NZZVhremQ3bVJkS3ZrOWJOTE9aU2o2eDIwRjd1UTlKY2dGNHZwVTAwQXdnZ095cnItb21sVWFJMnNTLUwyQXdpQ2N2RHp1bk93WF9YMTJKUXBXaWM?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que nuovo store a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en los últimos 5 días",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "a6c6be82ee2a6436",
