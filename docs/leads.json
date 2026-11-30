@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T23:08:04+00:00",
+  "updated_at": "2026-11-30T19:11:54+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891995,
-      "lon": 9.1864028,
+      "lat": 45.4891391,
+      "lon": 9.1868221,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -631,8 +631,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4490086,
-      "lon": 9.2000489,
+      "lat": 45.4502387,
+      "lon": 9.1996247,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -3290,6 +3290,84 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "264d9d122e3dbce0",
+      "name": "Milano. Borsa positiva in apertura +0",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-11-30",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-11-30T19:11:54+00:00",
+      "source": "Corriere dell'Economia",
+      "title": "Milano. Borsa positiva in apertura +0,5%. (30.11.2026) - Corriere dell'Economia",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaTBfZDhYRzRzbFgySnFmN0Y5ZUxiQ1JDdFFyVHNBMlp5V0dvR3JEbU9yTGpGNU1QSi14bGk0QThnQVF3dUEzUTF6NktOUTFyMVV0d0ZRRVlORFFWWnJrR1VnNDZZeVFQMzRWdkJRU01yN2FHMFBZVmVuSWFmYjF4aFlqdkFmd2tRS082aUxaaU5DNmxEUDdtTUktQQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Milano. Borsa positiva in apertura +0 es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "8fa4211af94ff21f",
+      "name": "OPS Retail",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-11-30",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-11-30T19:11:54+00:00",
+      "source": "la Repubblica",
+      "title": "OPS Retail, Tribunale Milano chiede apertura della liquidazione giudiziale - la Repubblica",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSXBWUEo3Q2pscHdsMHdLek45MUE3UTJYbHNBOFRWLXl2enlYcW9oY1pGWmtfMnF3RktldG51clk1LXRZdkJBUFpsVkZhQ011M0NndThUbVc4OGRxbVozekVwVjNVeGZiZGlkMWxIRlB4VTQzWHN0dnJEMi1BNWtMR0d5Z2JnTFJwRG9LakdidEhsRHVNWWVONnNVRk9IOWV4OGdnNXBrbzMzdkZ5bTQ1cmtrUmlqVmU0cVVQbl9hVVk?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que OPS Retail es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "b68df871f0bbba13",
