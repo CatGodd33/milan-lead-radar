@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:11:54+00:00",
+  "updated_at": "2026-12-02T02:28:10+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891391,
-      "lon": 9.1868221,
+      "lat": 45.4891995,
+      "lon": 9.1864028,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -3290,6 +3290,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "4695326a5c4a61be",
+      "name": "Nuove aperture a Milano",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-01",
+      "article_age_days": 1,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-02T02:28:09+00:00",
+      "source": "UniversiNet Magazine",
+      "title": "Nuove aperture a Milano: 12 ristoranti e locali da provare - UniversiNet Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPV0hrQ2RsVWNac0EwM2VmdXViTTBMOUltckRsMV9zNDA1VkRvNEtKVW9Nek1ydFpsQnJKSVhmWEFfZ1lpVmRwZzdBcHpEWWQ3bmdoWnZ1T2x0emVOX2c1TWw4bnhvb0E3dzFLZjdFTHIxTGFmc1p4X2o1dEVXVUZDLXVB?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Nuove aperture a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "264d9d122e3dbce0",
