@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T07:19:22+00:00",
+  "updated_at": "2026-12-04T09:09:50+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -631,8 +631,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4502387,
-      "lon": 9.1996247,
+      "lat": 45.4490086,
+      "lon": 9.2000489,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -648,6 +648,46 @@
         "todavía construyendo reputación pública"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "389058572113ae38",
+      "name": "sotto un tendone da circo (dopo cena si balla lo swing)",
+      "category": "Ristorante",
+      "score": 75,
+      "published": "2026-12-03",
+      "article_age_days": 1,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-04T09:09:50+00:00",
+      "source": "MilanoToday",
+      "title": "A Milano il ristorante di cucina tipica più atteso apre sotto un tendone da circo (dopo cena si balla lo swing) - MilanoToday",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9KdkZxb2FqZzhadTd4WTJQR2Q1ODctdDRlV0Rnc3l2MUFsYld1RzZ4NU5JSmJGd1N4MTExMzhZNGJzeWZnUFdCQ1g0VWZSV2dWUzR0bUJwOG9sLVBnOHNJeHhsSnF3aEF2aVJrMWk4V3lVcXBxQlZsa3JveXBld1U?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "menú QR + fidelización digital",
+      "matched_services": [
+        "menú QR",
+        "web y reservas",
+        "fidelización digital"
+      ],
+      "opener": "He visto que sotto un tendone da circo (dopo cena si balla lo swing) acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para menú QR",
+        "encaje comercial alto para web y reservas"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
     },
     {
       "id": "37af2bfc37e165c0",
@@ -2660,6 +2700,48 @@
       ]
     },
     {
+      "id": "f388b637511387ba",
+      "name": "prima pasticceria tradizionale di wagashi giapponese (c",
+      "category": "Bar / Cafeteria",
+      "score": 60,
+      "published": "2026-11-21",
+      "article_age_days": 13,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-04T09:09:50+00:00",
+      "source": "CiboToday",
+      "title": "Questa coppia apre a Milano la prima pasticceria tradizionale di wagashi giapponese (con anche tè e sushi) - CiboToday",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT19tU0FBUWQzVFVCU1R3VWNweWRFejlzRnE3OUtld1QtMEMweWdkS20zRFNQd0tVY1I2djd0U1RNZU9GV0dsM1dlSy15WHZkd2NvNlBjd21LdFc4UmVXNkxhN0hPNFVBVGdad2t1U2NoMFQzOV9DdEJYeHllR2dXX1V3MEFYWFFOTktWdjViNUxZejNJX1ViN1M3X2RIVVdU0gGgAUFVX3lxTE9rQ09iXzJ3dktqQjY2S3hQNEo1SlFRWU1GTl9iZmZ2U0VUQTdHaW9IbEhaOWIzdVZSSlR1cWVuUlZrQWdnalhxNmhYVEJucmFFV1BqeWJ5RDdhTFViMHZUVkQwTHFhbk9VQ3Q4VUUtQVBfTzQ1bE5mM18yNklqc3QxWUR4MVNfeEtIc1p3NXJZNEdfeFRNT05XeWZhQzZqbEg?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "tarjeta de sellos digital + menú QR",
+      "matched_services": [
+        "tarjeta de sellos digital",
+        "menú QR",
+        "web"
+      ],
+      "opener": "He visto la apertura de prima pasticceria tradizionale di wagashi giapponese (c. Vuestro tipo de negocio es perfecto para una tarjeta digital de cafés o consumiciones que convierta visitas ocasionales en clientes habituales.",
+      "reasons": [
+        "noticia de las últimas dos semanas",
+        "señal explícita de apertura",
+        "encaje comercial alto para tarjeta de sellos digital",
+        "encaje comercial alto para menú QR"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "noticia demasiado antigua",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
+    },
+    {
       "id": "09f50fa414836b96",
       "name": "campo sportivo del quartiere Barona",
       "category": "Otro negocio local",
@@ -3290,6 +3372,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "ed05a34cf0de39a2",
+      "name": "suo primo holiday shop a Milano",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-03",
+      "article_age_days": 1,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-04T09:09:50+00:00",
+      "source": "BeBeez",
+      "title": "Apothéke Alimentare (Gigante Alimentari) apre il suo primo holiday shop a Milano - BeBeez",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmJfRG5MMzlRZXEtTmVwLVpHdzY2OUNwcUlxbE45R1E3dkNZd3hNNHBUSF8yQ3RreW1oNm1nQlNFR1FjbDR3U2RiUjQ1YlRWSGRyWUZvX2NIRHF6Q3BCVFdfQ2JKR1Ixb09fVEhWUTlvNlN2NkhDeVdaZndmNFlUY0R6RnQyYUJ3T1U0QWlCSjFXdWlybTc4SUotT3NJSHRUMGRoWUhrVDA1d2J1VnB0NUtB?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que suo primo holiday shop a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "4695326a5c4a61be",
