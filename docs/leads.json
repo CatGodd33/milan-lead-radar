@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T09:09:50+00:00",
+  "updated_at": "2026-12-04T23:55:52+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891995,
-      "lon": 9.1864028,
+      "lat": 45.4891391,
+      "lon": 9.1868221,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4576103,
-      "lon": 9.1815916,
+      "lat": 45.4579831,
+      "lon": 9.1813918,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -648,6 +648,43 @@
         "todavía construyendo reputación pública"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "453e9bc2be40e3f1",
+      "name": "mercatino di Natale in Duomo",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-04",
+      "article_age_days": 0,
+      "opening_age_days": 0,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-04T23:55:52+00:00",
+      "source": "Il Giornale di Vicenza",
+      "title": "Foto: Col taglio del panettone a Milano inaugura il mercatino di Natale in Duomo - Il Giornale di Vicenza",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZHlwdU5faDJFY0NJaTFIemtqSUtkRzFkcG12ZUdaWl9IdTk3ZmVyYmpxUUNFZ01EWHhXck9FZjB4bHNlMXJXQnNiVndDY21XVWRuaEZ5Y0lOVjMyb0trYjVKajFDcDJnRFpkM2U0TXVid0JzQ19NTmtseWhwbzRqdGRQeXVNcllIUXh0ODNFa3dwMWV0TmpHNDFGNDhkNGNlRHZTcjZzNGc2c2NHdG5kbk5wR3RuQWs5UzZMSW9VaGxfZl9DX0d3MnFhZk9YeUE?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que mercatino di Natale in Duomo es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "389058572113ae38",
@@ -3413,6 +3450,45 @@
       ]
     },
     {
+      "id": "892de2b66fcf529a",
+      "name": "primo IKEA for Business",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-02",
+      "article_age_days": 2,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-04T23:55:52+00:00",
+      "source": "Pianeta Design",
+      "title": "Svolta storica a Milano: apre il primo IKEA for Business, oltre 1.000 mq dedicati a uffici, negozi e locali - Pianeta Design",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMXlsenIwaS16aGxNU3dhRzlGNzNCT0RzUWtLSElRaFZFbl9fYUYyVHloNllyQkhwNE1hNEhNTTBJVFVzTGhMbDRheGdXbXhrWHN3VUdRWmw0VUpaSTU1eXQ5QmxLUVZxT0NWcnBkTlNQYmROdTVYT1JiYTEyTk05bXB2YllZM2tkclFaWmQxbUFPR2VyRU1rdEdLWTlSbUhMNjV1dHhDYUNEX1NCZ185VlZFaHRET1dyOHJiQVpIckZBWEFndmF2bzljM2dmbGxMQmNZN1duWURjQQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que primo IKEA for Business es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
+    },
+    {
       "id": "4695326a5c4a61be",
       "name": "Nuove aperture a Milano",
       "category": "Otro negocio local",
@@ -5601,6 +5677,45 @@
         "señal explícita de apertura"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "035ba253e9d47923",
+      "name": "OPS Retail",
+      "category": "Otro negocio local",
+      "score": 48,
+      "published": "2026-11-30",
+      "article_age_days": 4,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-04T23:55:52+00:00",
+      "source": "Borsa Italiana",
+      "title": "OPS Retail, Tribunale Milano chiede apertura della liquidazione giudiziale - Borsa Italiana",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQYWowNXZpZW9BMWdFQnE2RUEtUkwyZlVMb184OEgwbzRXN0xTX1JUd3JERnl1WHQ4Z1VNbHBBM2M5c2EwTk9MckpJV1kza3VXSVZ2endWcVhxd3N5ZUYzdmI4YVMxSy1pTFZMYVc0VXRNRTF1ekpKMmt1R3VPcVFrUVU5Nm8tTDZGV1pYV0l1QTNtWGV4QTBvT0xaQmt0U3dRQlVyZWhLaWtSekZMQ1pVaGFrYWNkZWtBaTVWWDM3TmN2WDVWQ0VUbG5CUHNRZWhuQ0xLNS1GdThIZGZHWHNETmVqbjQxN1laSkpmOGUxMU9Kb0FlZDd6YQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que OPS Retail es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en los últimos 5 días",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "9f394d058cbe0e00",
