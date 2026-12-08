@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891391,
-    "lon": 9.1868221,
+    "lat": 45.4891995,
+    "lon": 9.1864028,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -158,8 +158,8 @@
     "title": "I Fruttini arrivano a Milano",
     "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
     "address": "Via Mercato 30, Milano",
-    "lat": 45.4712024,
-    "lon": 9.1842134,
+    "lat": 45.4719812,
+    "lon": 9.1839534,
     "emails": [],
     "phones": [],
     "instagram": [
@@ -645,6 +645,46 @@
       "todavía construyendo reputación pública"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "dffefcd2390bc09e",
+    "name": "Hanno aperto una trattoria (non turistica) in Duomo a M",
+    "category": "Ristorante",
+    "score": 75,
+    "published": "2026-12-06",
+    "article_age_days": 2,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-08T18:25:00+00:00",
+    "source": "MilanoToday",
+    "title": "Hanno aperto una trattoria (non turistica) in Duomo a Milano. Ora raddoppiano con una gastronomia - MilanoToday",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNTkzVmFrNHV0enE4TzM0SWJGWmlyNFE5Z2h3T19PRDdXRndaN0pLMWg3Tzc0N2ZFRnZ4V2dlbGRXaHRJSlZiYm55T3MzTlhoZ2xQT3BmSml3VHk4SEFiVTFpSmRhMVpLV0dNU2xxVDNnTU5zNkRWTjhaSTdvVlQ5a2RB?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "menú QR + fidelización digital",
+    "matched_services": [
+      "menú QR",
+      "web y reservas",
+      "fidelización digital"
+    ],
+    "opener": "He visto que Hanno aperto una trattoria (non turistica) in Duomo a M acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para menú QR",
+      "encaje comercial alto para web y reservas"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil"
+    ]
   },
   {
     "id": "453e9bc2be40e3f1",
@@ -5713,6 +5753,45 @@
       "señal explícita de apertura"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "857c53ca9c283314",
+    "name": "Gourmet Store",
+    "category": "Otro negocio local",
+    "score": 48,
+    "published": "2026-12-04",
+    "article_age_days": 4,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-08T18:25:00+00:00",
+    "source": "MilanoToday",
+    "title": "Gourmet Store, Express e GranSpesa a Milano, così cambia la rete ex Carrefour con il rilancio di Gs: ecco dove hanno aperto - MilanoToday",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1nWWpuZzlWRzc1OFRCRWtCVC15M3JrVlp1SUNWckVXSm1NdlIzM1ZPMlloYWk0a2lQTXRPTHh3cVpSZUk0MF9YQkF3ejVoQzQzWUZuR1hHNmlGRFN1MzN0Wk54Z3JoQXRtYmViUW9WVVZCWENMaHBPdg?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que Gourmet Store es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en los últimos 5 días",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "035ba253e9d47923",
