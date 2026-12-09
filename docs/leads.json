@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T18:25:00+00:00",
+  "updated_at": "2026-12-09T20:57:25+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891995,
-      "lon": 9.1864028,
+      "lat": 45.4891391,
+      "lon": 9.1868221,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4576103,
-      "lon": 9.1815916,
+      "lat": 45.4579831,
+      "lon": 9.1813918,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -161,8 +161,8 @@
       "title": "I Fruttini arrivano a Milano",
       "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
       "address": "Via Mercato 30, Milano",
-      "lat": 45.4719812,
-      "lon": 9.1839534,
+      "lat": 45.4712024,
+      "lon": 9.1842134,
       "emails": [],
       "phones": [],
       "instagram": [
@@ -631,8 +631,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4502387,
-      "lon": 9.1996247,
+      "lat": 45.4490086,
+      "lon": 9.2000489,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -2777,6 +2777,44 @@
       ]
     },
     {
+      "id": "df3ffa11b11a58b8",
+      "name": "mercatino di Natale in Duomo",
+      "category": "Otro negocio local",
+      "score": 60,
+      "published": "2026-12-04",
+      "article_age_days": 5,
+      "opening_age_days": 5,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-09T20:57:25+00:00",
+      "source": "L'Arena",
+      "title": "Foto: Col taglio del panettone a Milano inaugura il mercatino di Natale in Duomo - L'Arena",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNXlObEJEVWNPZmFLcXFkWVNHSjVmQS1NQmt4V3BSZHVjeTVsUnZrSGV4aWtNSUI2eU53NEU0ZmZMX2JRXzJ0cWs1R0JHQzRIYmpuUW41VjFGYlo1ZXd6dTl2SnpqMENzMUJpU0J5OVlNZlJ2VEx5QlZodHIwU0ZzdFh5Um1xLUR4TjZVUGpfZDVWMmJHTEZMUm1ndGZkRnVtbjF4Y24ydl9CYWxCaUdOS3RKMHprc1NPenUxRHpR?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que mercatino di Natale in Duomo es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en los últimos 5 días",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "sector sin encaje claro"
+      ]
+    },
+    {
       "id": "f388b637511387ba",
       "name": "prima pasticceria tradizionale di wagashi giapponese (c",
       "category": "Bar / Cafeteria",
@@ -3449,6 +3487,161 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "fcd9a89a196133cc",
+      "name": "Esselunga investe nel format laEsse con una nuova apert",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-09",
+      "article_age_days": 0,
+      "opening_age_days": 0,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-09T20:57:24+00:00",
+      "source": "GDO News",
+      "title": "Esselunga investe nel format laEsse con una nuova apertura nel centro di Milano - GDO News",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR2xvbjJOZXRCVDVZZ3lXSjVVX1dkMDUwcXJ5TDhBVzg2T0JpbGlFTjVRc1BsU3BRNVBFQlJfVzd1YnFhTG5lM0VVaDRlODBGYXh6U2lCdnRFa2EzWmh1ZkYtTWp0emUxMDZKMWZmek5mcEx4S21MQmhzRlBuZ2l5S1E2dXVtNXdHLXh1dkhGLUlIaEc5SHJPYlZsZWRqcUxxYXdFV09vak8tUUMwbnBFNHZFaWo?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Esselunga investe nel format laEsse con una nuova apert es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente",
+        "empresa grande: venta potencialmente más lenta"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "22f24ea9f17437cf",
+      "name": "Nintendo POP-UP STORE di Milano",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-09",
+      "article_age_days": 0,
+      "opening_age_days": -15,
+      "opening_recency": "fecha de apertura detectada: 2026-12-24",
+      "opening_confidence": "alta",
+      "found_at": "2026-12-09T20:57:25+00:00",
+      "source": "Akiba Gamers",
+      "title": "Nintendo POP-UP STORE di Milano: apertura prolungata fino al 24 dicembre - Akiba Gamers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZC1ZSmV2dWVfSjJhSmhWR01uV0hNY3NNVlU3X1dKbHYyUzBTUUZVUWttY1NjNDZkYmFnbTc3SU9YWk9weGk5UFFFXy1pVV92T3pZb0FtLWxheWNYaFBlcGtITk9WdFg3Qkxpalp3TU04bzl1dndxczRIdjRISWtTNmhYaHpDbmZoWWJYSTBMaEJWMDd4Sk1IWl9YR0JxU2ZUNWktRA?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Nintendo POP-UP STORE di Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "apertura todavía demasiado lejana",
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "1f28236b1754da5c",
+      "name": "Il Pop-up Store Nintendo di Milano prolunga l’apertura",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-09",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-09T20:57:25+00:00",
+      "source": "Toystore",
+      "title": "Il Pop-up Store Nintendo di Milano prolunga l’apertura fino a Natale - Toystore",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBZNVZINU1NSmZscDdMU2JJa2JqUWZJVDJ4eHo1Sy13Umdhblp3ZmNlVVNBdTJGTlF1R1YzakpaSWtJUzZWUU5zNS1VVGpFcXhZUjJZdnVFSjhLR1NFYkhXNDZqWTFBdklaZnEtbkN1WVNLZzV3LTJEUy1LeEw?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Il Pop-up Store Nintendo di Milano prolunga l’apertura es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "ed4b6a2f06151a51",
+      "name": "nuovo locale a Milano nell’ex sede ATM e accelera sulla",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-09",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-09T20:57:25+00:00",
+      "source": "BeBeez",
+      "title": "Baladin apre un nuovo locale a Milano nell’ex sede ATM e accelera sulla ristorazione - BeBeez",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU2tMdUJTempMck9hbDlGajVHZWlpblZJM0FnaTdqbDdkV1BzQ3E5bm5JRUUxUDRrb1hmSk9tb21Qa09EUF9wWUVhWkRVUXEzZ1llT2pya1haaHZ6eGZ3QjU1bHpURmpxZ2NZOVY4MnM0SGN4RlgtREVaMTJadEhhQjRXejFEV2NTTHV3dU9IQTRrOUJZbExPWDVVY1dzZGNrOHRSaDNFem9FSjAyaGhrUGtsYU1PRC00?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que nuovo locale a Milano nell’ex sede ATM e accelera sulla es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "1397afc2f57d2535",
