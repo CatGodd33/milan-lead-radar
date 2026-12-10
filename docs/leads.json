@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T20:57:25+00:00",
+  "updated_at": "2026-12-10T22:42:18+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -631,8 +631,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4490086,
-      "lon": 9.2000489,
+      "lat": 45.4502387,
+      "lon": 9.1996247,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -648,6 +648,43 @@
         "todavía construyendo reputación pública"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "ac4dedbf815a7668",
+      "name": "con il suo primo temporary store fuori dalla Toscana",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-10",
+      "article_age_days": 0,
+      "opening_age_days": 0,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-10T22:42:18+00:00",
+      "source": "BeBeez",
+      "title": "Fiore 1827 debutta a Milano con il suo primo temporary store fuori dalla Toscana - BeBeez",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT3BOTWlkZjhVMzdURUJwLUZZSktUMnJmT252R0tmdTFtZlY5TndHYlBlckx2ZnIxSTk2WmJqdS1ndEpoVWJjUnlfM1VtUV93cDNOUlJRQ0huSV84dTVLX1lZUzdwMGtOOU9CaktHdVVZZHZlc1E1V1kyajA1bi1yM1lOSm9LcUtYTDFPczREZEpNT09rNVZOOFdRUFpwRU5PN3hwUy1KSFRGYjB6ZFVuX2pKWE8?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que con il suo primo temporary store fuori dalla Toscana es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "dffefcd2390bc09e",
@@ -2490,6 +2527,47 @@
         "sector ideal: ristorante"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "3ab7d6414d83623f",
+      "name": "Hanno aperto una trattoria (non turistica) in Duomo a M",
+      "category": "Ristorante",
+      "score": 68,
+      "published": "2026-12-06",
+      "article_age_days": 4,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-10T22:42:18+00:00",
+      "source": "CiboToday",
+      "title": "Hanno aperto una trattoria (non turistica) in Duomo a Milano. Ora raddoppiano con una gastronomia - CiboToday",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNd3B4TW5XLVFjVHhXc2twN1RDeTRKOVE3WmdWT19YYWprNWpHUEl2N3dwZ0loZHVqZ0NSU3VaTjBmcTdkODVzVHBrTzR6TGpOaDB5Yml6a1VCSVpqVGFEMklaaDJ1ZnRiVTBOdURhVksxT0dEZy1UZlBjZ1RfRkhmS2FGT044T0F2ZWfSAYoBQVVfeXFMT3Rqd2JlRzRrMktabm9NZ0hCc2N0cW5oUGhDY0h2OE5VdXZBemg5Y29IRnRjZDNCbTlGUjhwSlRYbXNIRUpnN3d1dHVIZTlJalJZNlpzajZ0ZG9SVXlsR0tVZDRsWGhpQXo3ZlNpbW93d3BIaUo0MUdtZ2thQ3owQ2xUNGc5UlR6dkJ3?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "menú QR + fidelización digital",
+      "matched_services": [
+        "menú QR",
+        "web y reservas",
+        "fidelización digital"
+      ],
+      "opener": "He visto que Hanno aperto una trattoria (non turistica) in Duomo a M acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+      "reasons": [
+        "noticia publicada en los últimos 5 días",
+        "señal explícita de apertura",
+        "encaje comercial alto para menú QR",
+        "encaje comercial alto para web y reservas"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
     },
     {
       "id": "f141d4c15d408351",
