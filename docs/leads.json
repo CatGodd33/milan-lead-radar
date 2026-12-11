@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:42:18+00:00",
+  "updated_at": "2026-12-11T23:29:59+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4579831,
-      "lon": 9.1813918,
+      "lat": 45.4576103,
+      "lon": 9.1815916,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -631,8 +631,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4502387,
-      "lon": 9.1996247,
+      "lat": 45.4490086,
+      "lon": 9.2000489,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -674,6 +674,43 @@
         "web profesional"
       ],
       "opener": "He visto que con il suo primo temporary store fuori dalla Toscana es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "26fec4f95eaa077f",
+      "name": "nuovo supermercato in corso Milano a Verona",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-10",
+      "article_age_days": 1,
+      "opening_age_days": 1,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-11T23:29:59+00:00",
+      "source": "Verona Economia",
+      "title": "Lidl inaugura il nuovo supermercato in corso Milano a Verona: previste nuove 8 assunzioni - Verona Economia",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNY01ZN0c3bEJtS2MwN2JSWGpsOVBJVUZTdWhXeUxwOC02S3E2Y3JxMDczVTk2V2Q3QXltSHRlV1NXWGhMYW1ibE9HNGZveVZ0SW1KSzI3dFV2RG5VUDJQZFl6TVhlZFN4MWtab254dHg4N3ZsV2F1eXM2SVIxREgyZXgyUWVzbzhrQUtHSmQ1N0lvSFNmZHdhS3l0M3czOFVseGdldHF0SVhydWM0NF9HSmpnZjBfbGl3QWtyRVdGc29GdEN5N25DRE9STksxNlBlaFkxR1lsNkhfQ1dLVHZJTzFUZ3IwejJoZUhqMzMyTGV0R0pO?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "corso Milano",
+      "lat": 45.5865154,
+      "lon": 9.1455783,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que nuovo supermercato in corso Milano a Verona es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
       "reasons": [
         "noticia publicada en las últimas 48 horas",
         "señal explícita de apertura",
