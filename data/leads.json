@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891391,
-    "lon": 9.1868221,
+    "lat": 45.4891995,
+    "lon": 9.1864028,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -628,8 +628,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4490086,
-    "lon": 9.2000489,
+    "lat": 45.4502387,
+    "lon": 9.1996247,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -3599,6 +3599,45 @@
       "sector ideal: bar / cafeteria"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "c684630d7f7261df",
+    "name": "Nintendo estende l'apertura del Pop-Up Store di Milano",
+    "category": "Otro negocio local",
+    "score": 55,
+    "published": "2026-12-10",
+    "article_age_days": 2,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-12T22:10:28+00:00",
+    "source": "The Games Machine",
+    "title": "Nintendo estende l'apertura del Pop-Up Store di Milano - The Games Machine",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbFd6V045c2NPMk9YYXJjMl81MWIwODg0dFM3VEJSY24wdGZnRE0wRFhFYVJySVJmTzJjQ294Yk8wQnBrRjZpeGV5SHYwRVMxU2FCSmk1R1plMXVOM251WENRTnhiSWg5a3NfekVBaXRlUlRQZTdBWFlPMFQ0eDlSZU5oTWwwYUJtWEMxVmtMSFprcWcxbU41eGw5TXJHWW1wMkR3UlVOdGE4LW5uNm1MRUtFLWVTalRXSktoNDRsMlE4YXJaRF84NC03MA?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que Nintendo estende l'apertura del Pop-Up Store di Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "fcd9a89a196133cc",
