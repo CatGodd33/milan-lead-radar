@@ -647,6 +647,83 @@
     "status": "Nuevo"
   },
   {
+    "id": "6c94d9109ddc6b73",
+    "name": "hamburgeria a Milano",
+    "category": "Otro negocio local",
+    "score": 75,
+    "published": "2026-12-14",
+    "article_age_days": 1,
+    "opening_age_days": 1,
+    "opening_recency": "apertura asociada a la noticia reciente",
+    "opening_confidence": "media",
+    "found_at": "2026-12-15T01:42:04+00:00",
+    "source": "MilanoToday",
+    "title": "CiccioGamer89 apre una hamburgeria a Milano: coda fuori dal locale per l'inaugurazione - MilanoToday",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNd2t5NXIwakNJSlRBOXBTdHBlb2xjMG9MYlNkaFRMUFF6N0tubko1VHRic3R2UVhHTDdCWWtYWXhHME1HNlJyZWxJNHg1MlpCR2xaalFmNmtaQUdxU2NzSlpJVDRUWjVkMVRpMHEwOUh5SVRwUVp3dnZmUGhVbVZJWmo4MzhDRWxjS2ZUeVdvcHZCQQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que hamburgeria a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional",
+      "apertura asociada a la noticia reciente"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "sector sin encaje claro"
+    ]
+  },
+  {
+    "id": "92f9d845b4bd4531",
+    "name": "a Milano",
+    "category": "Ristorante",
+    "score": 75,
+    "published": "2026-12-14",
+    "article_age_days": 1,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-15T01:42:04+00:00",
+    "source": "La Cucina Italiana",
+    "title": "Mauro Colagreco arriva a Milano: sarà il nuovo Mentor del ristorante Horto - La Cucina Italiana",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTTJhOGtyNWJ1YlJqckZEdjl2M1pEZE00OHI0NDJ1Mk1SNHdReE92amZQNF9NVFlSOFNiRTFrYnpjYXY5MTNIbEljczczWVZYMVZfNmt6LS1DbkZpSmpPVjJ2Tkk4akE4WlY4R0h3WDRsektRTnZHSHF3Qno5eG9acHBFTmt0TVl4cVVIcld4b3ZTNGlRX1plSHNzNVFGRTJRLXVmbGlOZDR4VXg2RWV4OENzcEM?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "menú QR + fidelización digital",
+    "matched_services": [
+      "menú QR",
+      "web y reservas",
+      "fidelización digital"
+    ],
+    "opener": "He visto que a Milano acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para menú QR",
+      "encaje comercial alto para web y reservas"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil"
+    ]
+  },
+  {
     "id": "ac4dedbf815a7668",
     "name": "con il suo primo temporary store fuori dalla Toscana",
     "category": "Otro negocio local",
