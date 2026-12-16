@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891995,
-    "lon": 9.1864028,
+    "lat": 45.4891391,
+    "lon": 9.1868221,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -6335,6 +6335,45 @@
       "señal explícita de apertura"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "18b53facdf9c14eb",
+    "name": "terrazza coperta e il nuovo menù di FIVE",
+    "category": "Otro negocio local",
+    "score": 48,
+    "published": "2026-12-13",
+    "article_age_days": 3,
+    "opening_age_days": 3,
+    "opening_recency": "apertura asociada a la noticia reciente",
+    "opening_confidence": "media",
+    "found_at": "2026-12-16T23:26:56+00:00",
+    "source": "La Gazzetta del Gusto",
+    "title": "Rooftop a Milano in inverno: l’Hotel Calimala inaugura la terrazza coperta e il nuovo menù di FIVE - La Gazzetta del Gusto",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQS1iQWhDeS1MN0xnZkR0RjVpNVhyVnNTRHRSWWtrS2RNZ21vSXN2cjhxa0Q4MndJMXdWS3N6UXFYLXFFSGZiX1JRUlFoTldoSXRzY3I3czdxY056X2xQejBLcTJKNVByQlNudFlhb1lGdEpGWEptZF9vOVR6TEcwSTFJQkxncUxrQW1IdDJjRjI?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que terrazza coperta e il nuovo menù di FIVE es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en los últimos 5 días",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional",
+      "apertura asociada a la noticia reciente",
+      "empresa grande: venta potencialmente más lenta"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "857c53ca9c283314",
