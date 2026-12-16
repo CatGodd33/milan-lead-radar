@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:42:04+00:00",
+  "updated_at": "2026-12-16T02:19:36+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891995,
-      "lon": 9.1864028,
+      "lat": 45.4891391,
+      "lon": 9.1868221,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -259,6 +259,46 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "f138d5cb5f7db685",
+      "name": "bar super economico (birra a 2€",
+      "category": "Bar / Cafeteria",
+      "score": 77,
+      "published": "2026-12-15",
+      "article_age_days": 1,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-16T02:19:36+00:00",
+      "source": "CiboToday",
+      "title": "Un farmacista e food blogger napoletano apre a Milano un bar super economico (birra a 2€, tapas da 3,5) - CiboToday",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWtDZE5sUzlQdzBZU1lIMDhuU2d0b0R3eVhja21KODR0UFJfY2JMVmV1cENZU3VxRmxJNTVxb3ZLWGF1c21TRm1LT0htOTNRSG1lOWVKLXdsN3NGTmV5TFBnVVY4bVJUSDN6cm5DaXNTZFFiYnpsNWR4YlpzeXpTR0ZiZlVLMWxoUTJBWVQtUnXSAZABQVVfeXFMUDUtQjJyNjJmTkpIc2NzV1psekxrNTI3S1U3ZnVTaVRpak5rdW9lOHBTbk42cWpMNy1zTXJkTjhITmtnVkdlLXFMZERBOHR0RVoyYUZTMUM5S0pPZmpmY3N6Qm1ObmhoVmd5aGhxM2NjRGhEQW8wNWZQLXdCWWdqWWpzTnExVERNUVY4WlhSTk9V?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "tarjeta de sellos digital + menú QR",
+      "matched_services": [
+        "tarjeta de sellos digital",
+        "menú QR",
+        "web"
+      ],
+      "opener": "He visto la apertura de bar super economico (birra a 2€. Vuestro tipo de negocio es perfecto para una tarjeta digital de cafés o consumiciones que convierta visitas ocasionales en clientes habituales.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para tarjeta de sellos digital",
+        "encaje comercial alto para menú QR"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
     },
     {
       "id": "c8070a1cff1b5739",
@@ -3679,6 +3719,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "4df3f74416ee0b7b",
+      "name": "nuovo punto vendita insieme ad Altromercato",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-15",
+      "article_age_days": 1,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-16T02:19:36+00:00",
+      "source": "Foodweb",
+      "title": "NaturaSì apre a Milano un nuovo punto vendita insieme ad Altromercato - Foodweb",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlRaTld5NDB4ckdfMDBPVkxhczNTY3hfZXpsLTZDY2R0RThTeWZSVFl1T3VCLVRWc2VEZ2YyZVVFY29wTjFNM0VGN1lLUVAyV21heTJ5ZDR5SnRqWGtBR2tmbldvaE5MSFRHVEZkZHBJNVp5d2FRSURMR0xXQ2N0d3otMk9RQjh6M2pUa2QwY21feGY0V0VyMlp2YWxld3hzNHAw?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que nuovo punto vendita insieme ad Altromercato es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "c684630d7f7261df",
