@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891391,
-    "lon": 9.1868221,
+    "lat": 45.4891995,
+    "lon": 9.1864028,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -271,6 +271,46 @@
     "source": "CiboToday",
     "title": "Un farmacista e food blogger napoletano apre a Milano un bar super economico (birra a 2€, tapas da 3,5) - CiboToday",
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWtDZE5sUzlQdzBZU1lIMDhuU2d0b0R3eVhja21KODR0UFJfY2JMVmV1cENZU3VxRmxJNTVxb3ZLWGF1c21TRm1LT0htOTNRSG1lOWVKLXdsN3NGTmV5TFBnVVY4bVJUSDN6cm5DaXNTZFFiYnpsNWR4YlpzeXpTR0ZiZlVLMWxoUTJBWVQtUnXSAZABQVVfeXFMUDUtQjJyNjJmTkpIc2NzV1psekxrNTI3S1U3ZnVTaVRpak5rdW9lOHBTbk42cWpMNy1zTXJkTjhITmtnVkdlLXFMZERBOHR0RVoyYUZTMUM5S0pPZmpmY3N6Qm1ObmhoVmd5aGhxM2NjRGhEQW8wNWZQLXdCWWdqWWpzTnExVERNUVY4WlhSTk9V?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "tarjeta de sellos digital + menú QR",
+    "matched_services": [
+      "tarjeta de sellos digital",
+      "menú QR",
+      "web"
+    ],
+    "opener": "He visto la apertura de bar super economico (birra a 2€. Vuestro tipo de negocio es perfecto para una tarjeta digital de cafés o consumiciones que convierta visitas ocasionales en clientes habituales.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para tarjeta de sellos digital",
+      "encaje comercial alto para menú QR"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil"
+    ]
+  },
+  {
+    "id": "d76878c8d1bf181a",
+    "name": "bar super economico (birra a 2€",
+    "category": "Bar / Cafeteria",
+    "score": 77,
+    "published": "2026-12-15",
+    "article_age_days": 1,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-16T17:14:00+00:00",
+    "source": "MilanoToday",
+    "title": "Un farmacista e food blogger napoletano apre a Milano un bar super economico (birra a 2€, tapas da 3,5) - MilanoToday",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOR25vbWEwVjZVZDVLSjJGRGZKcUkwOUFHVFgyS2xEVXZUaWxFekQzTTc5RGlsOGRRUVIwOThwVFdVNlJZX21RYlYwU3dFTXc1RXc0cmJjMGlDWW9USGFxeUhWSmtkdTc3dml5SGJKeG9rYjRrX0stSEdOdTJ0QlZKSVgzME1iMXBB?oc=5&hl=it&gl=IT&ceid=IT:it",
     "address": "Milano",
     "lat": null,
     "lon": null,
@@ -668,8 +708,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4502387,
-    "lon": 9.1996247,
+    "lat": 45.4490086,
+    "lon": 9.2000489,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -3716,6 +3756,45 @@
       "sector ideal: bar / cafeteria"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "6122bdfc5c855021",
+    "name": "taperia napoletana con birre a 2 euro",
+    "category": "Otro negocio local",
+    "score": 55,
+    "published": "2026-12-16",
+    "article_age_days": 0,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-16T17:14:00+00:00",
+    "source": "Gambero Rosso",
+    "title": "Un farmacista campano apre a Milano una taperia napoletana con birre a 2 euro - Gambero Rosso",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdzRta1M4N2hINnZTb1RodExWM0VZMEdacFRBekJsZXlvdUlxMzgxdWtnTzdTaVJyeHhKLVQwQ0NnUE9pYU1HMjFSTzMtYWxrX2N2UzdGNzJwUjJ4dmxXU29yRjkwVmVsVVRaQ1FaaGFVN1I5OXYzeFFIZmY0R2piano4X0ZqTmFtRzhaUmh0bmFUc3ItaHg5WlJIeUVXbFhTcjh1YVdhMjFFazJaN0htWnNHQXFZTTlVM3JyUnR4WQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que taperia napoletana con birre a 2 euro es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "4df3f74416ee0b7b",
