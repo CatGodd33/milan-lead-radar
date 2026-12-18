@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T21:13:14+00:00",
+  "updated_at": "2026-12-18T12:44:41+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4579831,
-      "lon": 9.1813918,
+      "lat": 45.4576103,
+      "lon": 9.1815916,
       "emails": [],
       "phones": [],
       "instagram": [],
