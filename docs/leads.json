@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:44:41+00:00",
+  "updated_at": "2026-12-18T21:08:51+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891995,
-      "lon": 9.1864028,
+      "lat": 45.4891391,
+      "lon": 9.1868221,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4576103,
-      "lon": 9.1815916,
+      "lat": 45.4579831,
+      "lon": 9.1813918,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -728,6 +728,43 @@
         "todavía construyendo reputación pública"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "91625760e7f9cadc",
+      "name": "suo primo flagship store a Milano",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-18",
+      "article_age_days": 0,
+      "opening_age_days": 0,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-18T21:08:51+00:00",
+      "source": "BeautyBiz",
+      "title": "Shaka inaugura il suo primo flagship store a Milano - BeautyBiz",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZ0czaGRsTGtDYnVkNHc0TkQ4ZnB4Z3Bab0hOYy1jR2dFc1JvV25aWFA4dlBPUGtENjRna2xpTkdLZVdkT211TVV4RjZlZUZqQ3g1MHBtV2Z6cHdxdF9TZnFxUjZEcF9tNEdZUFRHZ2oxaklvZXZhaFVFakd6a3FRSG80TFY0NTNhMzFmWU8zWjNPdw?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que suo primo flagship store a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "6c94d9109ddc6b73",
@@ -3796,6 +3833,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "3cde8da13d367b4e",
+      "name": "WALL STREET",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-18",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-18T21:08:51+00:00",
+      "source": "Milano Finanza",
+      "title": "WALL STREET: commento di apertura - Milano Finanza",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQkJFQ1plcEVQVS1zUlcya0l3bThHSXF0akdKQVc1dzh3cUZmR09DWTNndGtodUlXVkFvX09YTG1ERWFNMThkVDE1Skh1dDVpSHNtNVpzZC1WelIzT2Q4cXlLUkJDNjNzTTZzbVZvRlVqd3g0T0ZMbC1qRUFZbm9YWHlYd1ppUHBMa29RYUZiclF2TUQ4Zi1z?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que WALL STREET es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "6122bdfc5c855021",
