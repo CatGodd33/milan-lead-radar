@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:08:51+00:00",
+  "updated_at": "2026-12-19T12:06:10+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891391,
-      "lon": 9.1868221,
+      "lat": 45.4891995,
+      "lon": 9.1864028,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4579831,
-      "lon": 9.1813918,
+      "lat": 45.4576103,
+      "lon": 9.1815916,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -711,8 +711,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4502387,
-      "lon": 9.1996247,
+      "lat": 45.4490086,
+      "lon": 9.2000489,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -754,6 +754,80 @@
         "web profesional"
       ],
       "opener": "He visto que suo primo flagship store a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "bed5ff8f3e37a916",
+      "name": "Milano",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-18",
+      "article_age_days": 1,
+      "opening_age_days": 1,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-19T12:06:10+00:00",
+      "source": "Quindicinews.it",
+      "title": "Milano: rinviata a gennaio l’inaugurazione del murale “Il filo della pace” - Quindicinews.it",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT1RiRUVyTjZUdVBlX2NvazU5cDBUa1V4SGd4cWp1OHhJeVMzR2RUblhwa3Bmc0otbm1HTGJobXFja1UyNHpWN2lJZzY0S1h4Y1dKSjFCakNFbUU3bS0zVUpHLXNRcnVoZjJIMWJTVTB3TzNyU185TEwxWjF1T3NlT0NLeGxXVUpsMGx5T3lfOVowbVctcm9oS3ROd1FjR0dTZ0JfRGFjRkphUQ?oc=5",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional",
+        "apertura asociada a la noticia reciente"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "sector sin encaje claro"
+      ]
+    },
+    {
+      "id": "37b91a44410210b1",
+      "name": "nuova sede a Milano e diventa ‘Growth Accelerator Studi",
+      "category": "Otro negocio local",
+      "score": 75,
+      "published": "2026-12-18",
+      "article_age_days": 1,
+      "opening_age_days": 1,
+      "opening_recency": "apertura asociada a la noticia reciente",
+      "opening_confidence": "media",
+      "found_at": "2026-12-19T12:06:10+00:00",
+      "source": "Quotidiano di Foggia",
+      "title": "Innovazione: Bip Red inaugura nuova sede a Milano e diventa ‘Growth Accelerator Studio’ - Quotidiano di Foggia",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN2hFTFZCSHpZWlhHU1dWb25BVHBhWVI5UXJCMGQyWURKaDNJelBMY1p4RENNd3o2bXBUR3RsSzlrWjFHWWJGeXpvd3oyWWl0M3hrWnkxSTZEeThUbXZldFBRcUpBNFYtcFhVSjRLNTB6R19xWmJ2TW5rcjdhN05FM2ZsZ3JIUnphNWpRcGJIM2s1M25KRVk5Nk41azNLdGg1bzQzdl9EYXhnMnRnX2Q1N05aMlBCUQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que nuova sede a Milano e diventa ‘Growth Accelerator Studi es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
       "reasons": [
         "noticia publicada en las últimas 48 horas",
         "señal explícita de apertura",
