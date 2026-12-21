@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:18:58+00:00",
+  "updated_at": "2026-12-21T23:34:19+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -161,8 +161,8 @@
       "title": "I Fruttini arrivano a Milano",
       "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
       "address": "Via Mercato 30, Milano",
-      "lat": 45.4707892,
-      "lon": 9.1844383,
+      "lat": 45.4715215,
+      "lon": 9.1840827,
       "emails": [],
       "phones": [],
       "instagram": [
@@ -751,8 +751,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4490086,
-      "lon": 9.2000489,
+      "lat": 45.4502387,
+      "lon": 9.1996247,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -3674,6 +3674,48 @@
         "fidelización digital"
       ],
       "opener": "He visto que senmon acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+      "reasons": [
+        "noticia de las últimas dos semanas",
+        "señal explícita de apertura",
+        "encaje comercial alto para menú QR",
+        "encaje comercial alto para web y reservas"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "noticia demasiado antigua",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
+    },
+    {
+      "id": "d9cf645d2bc9a5ae",
+      "name": "a Milano",
+      "category": "Ristorante",
+      "score": 58,
+      "published": "2026-12-09",
+      "article_age_days": 12,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-21T23:34:19+00:00",
+      "source": "GazzettadiMilano.it",
+      "title": "Senmon apre a Milano, cucina giapponese e griglia robata vicino a CityLife - GazzettadiMilano.it",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPald3eWUySVpJbHRVVHVhZEZjODhhU3NuOUpBVXNvZGNybm9iMk1GLUEwWktDMkF0bWZ3RlN1M3VTbXNROG9CQVIyYzZRcmtXdEZ4T1ZCRFIzT2dsRkI3Y3JyUW1yb0J2QVBlMjVvOTdxbGdvSF8yYlV2Sm9zS01tX2F2Qi1ac242Y3dZOXZXOUVCQl9mV1ktSGVkaHhKSTJLRkppN0hPWXc4OXJGUkZPdw?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "menú QR + fidelización digital",
+      "matched_services": [
+        "menú QR",
+        "web y reservas",
+        "fidelización digital"
+      ],
+      "opener": "He visto que a Milano acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
       "reasons": [
         "noticia de las últimas dos semanas",
         "señal explícita de apertura",
