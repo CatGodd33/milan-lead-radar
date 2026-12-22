@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:34:19+00:00",
+  "updated_at": "2026-12-22T13:59:41+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -51,8 +51,8 @@
       "title": "Prima bottega no e low alcohol di Milano",
       "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
       "address": "Via Porro Lambertenghi, Milano",
-      "lat": 45.4891391,
-      "lon": 9.1868221,
+      "lat": 45.4891995,
+      "lon": 9.1864028,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4576103,
-      "lon": 9.1815916,
+      "lat": 45.4579831,
+      "lon": 9.1813918,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -161,8 +161,8 @@
       "title": "I Fruttini arrivano a Milano",
       "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
       "address": "Via Mercato 30, Milano",
-      "lat": 45.4715215,
-      "lon": 9.1840827,
+      "lat": 45.4707892,
+      "lon": 9.1844383,
       "emails": [],
       "phones": [],
       "instagram": [
@@ -768,6 +768,46 @@
         "todavía construyendo reputación pública"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "c9a6e539b2fede95",
+      "name": "Leonardo Maria Del Vecchio",
+      "category": "Ristorante",
+      "score": 75,
+      "published": "2026-12-22",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-22T13:59:41+00:00",
+      "source": "Corriere Milano",
+      "title": "Leonardo Maria Del Vecchio, l'acquisizione e il rilancio del ristorante La Briciola di Milano. E nuove aperture food a New York e a Londra - Corriere Milano",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeTdFSjh4djZFcVdWMmZQUjJLaWVnTGl1SDBKM00yNnFwM1d2REo2RzdiYm1KUmVpdHZsaXh4YW9lMER2c2JQYm50YUFYM19xbHBNMER4cmpPeDBEU3hwU2JBRVRDc2FWcHY4ek5YZmJNYl93NzRYWTdFWUU2QVI4WDdkYXZpSzE5dDRUdzBhQjYzWFAtVlFDLXRyN204ZF8za1JlT3daSEU3dEIydnhzUTliNGNDY2V2LVVWS0tqM0d3ZmY2eldhMXhFVHJub3ZqUEFkNm5SR1dhaURidzNvbzhfejFleDI2QTJFN1B4VkJlX1pIaWtZSXdCc1hnSmxoenNjMkd5SHJNamhZbE92M0FkM0NnZ2V5QTVCbm9oTFBJT0NQQ0h5TTRzd1dnTzBZaDVuR3JZSFlhU2ZEY0xURU5iLVM0TGVCQlpQbtIB0gJBVV95cUxNc2dYYU9RdGVXb2hBM0ZORy1CcjdHUDV1RkRsdjJfUnhIU3M3SWlhZTFtSFByTjN5MUQ3SjVxZmhOYWdjcDRpYmtTOVdsNHhxMjFQVjVKSlV4ZWx3akYwTmU4X3ItS1IweDZfUUJmY0xyNzNBY0oyaThQUGNSWXlLLUYwR0ZaUkV5ZVd4Tzd4MWI1SUk1ejF3cVZKLVVJaGhvUks1NWE3d1Y0VXhPUXBXYW5MR3Q3UGoyaXhXMGNKUEdqN0hibzJDbzZ5RlhPdFRfNjhPenp1eW5ZTEpDWVc5blNJRkp2YXpxZWJ2aXp0dU5lM0kyX2RmWDlfWjlITUlXcjU3R0JwVGhaV29qQWhqV09mZWR0ajg0WVdkc1hVSTJkRkhOOXFVMFUwU2ZoejRfZy13d2pjLU1TRFpDQjZtZHdYVlJQek1aS2hkNlJDVlVWUQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "menú QR + fidelización digital",
+      "matched_services": [
+        "menú QR",
+        "web y reservas",
+        "fidelización digital"
+      ],
+      "opener": "He visto que Leonardo Maria Del Vecchio acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para menú QR",
+        "encaje comercial alto para web y reservas"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
     },
     {
       "id": "91625760e7f9cadc",
