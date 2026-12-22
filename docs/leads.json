@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:59:41+00:00",
+  "updated_at": "2026-12-22T21:57:28+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4579831,
-      "lon": 9.1813918,
+      "lat": 45.4576103,
+      "lon": 9.1815916,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -751,8 +751,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4502387,
-      "lon": 9.1996247,
+      "lat": 45.4490086,
+      "lon": 9.2000489,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -783,6 +783,46 @@
       "source": "Corriere Milano",
       "title": "Leonardo Maria Del Vecchio, l'acquisizione e il rilancio del ristorante La Briciola di Milano. E nuove aperture food a New York e a Londra - Corriere Milano",
       "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQeTdFSjh4djZFcVdWMmZQUjJLaWVnTGl1SDBKM00yNnFwM1d2REo2RzdiYm1KUmVpdHZsaXh4YW9lMER2c2JQYm50YUFYM19xbHBNMER4cmpPeDBEU3hwU2JBRVRDc2FWcHY4ek5YZmJNYl93NzRYWTdFWUU2QVI4WDdkYXZpSzE5dDRUdzBhQjYzWFAtVlFDLXRyN204ZF8za1JlT3daSEU3dEIydnhzUTliNGNDY2V2LVVWS0tqM0d3ZmY2eldhMXhFVHJub3ZqUEFkNm5SR1dhaURidzNvbzhfejFleDI2QTJFN1B4VkJlX1pIaWtZSXdCc1hnSmxoenNjMkd5SHJNamhZbE92M0FkM0NnZ2V5QTVCbm9oTFBJT0NQQ0h5TTRzd1dnTzBZaDVuR3JZSFlhU2ZEY0xURU5iLVM0TGVCQlpQbtIB0gJBVV95cUxNc2dYYU9RdGVXb2hBM0ZORy1CcjdHUDV1RkRsdjJfUnhIU3M3SWlhZTFtSFByTjN5MUQ3SjVxZmhOYWdjcDRpYmtTOVdsNHhxMjFQVjVKSlV4ZWx3akYwTmU4X3ItS1IweDZfUUJmY0xyNzNBY0oyaThQUGNSWXlLLUYwR0ZaUkV5ZVd4Tzd4MWI1SUk1ejF3cVZKLVVJaGhvUks1NWE3d1Y0VXhPUXBXYW5MR3Q3UGoyaXhXMGNKUEdqN0hibzJDbzZ5RlhPdFRfNjhPenp1eW5ZTEpDWVc5blNJRkp2YXpxZWJ2aXp0dU5lM0kyX2RmWDlfWjlITUlXcjU3R0JwVGhaV29qQWhqV09mZWR0ajg0WVdkc1hVSTJkRkhOOXFVMFUwU2ZoejRfZy13d2pjLU1TRFpDQjZtZHdYVlJQek1aS2hkNlJDVlVWUQ?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "menú QR + fidelización digital",
+      "matched_services": [
+        "menú QR",
+        "web y reservas",
+        "fidelización digital"
+      ],
+      "opener": "He visto que Leonardo Maria Del Vecchio acaba de abrir. Puedo prepararos un menú QR muy fácil de actualizar y una tarjeta digital para que quienes os prueben vuelvan pronto.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para menú QR",
+        "encaje comercial alto para web y reservas"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil"
+      ]
+    },
+    {
+      "id": "fd3d770eb10f573f",
+      "name": "Leonardo Maria Del Vecchio",
+      "category": "Ristorante",
+      "score": 75,
+      "published": "2026-12-22",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-22T21:57:28+00:00",
+      "source": "Corriere Milano",
+      "title": "Leonardo Maria Del Vecchio, l'acquisizione e il rilancio del ristorante La Briciola di Milano. E nuove aperture food a New York e a Londra - Corriere Milano",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNc2dYYU9RdGVXb2hBM0ZORy1CcjdHUDV1RkRsdjJfUnhIU3M3SWlhZTFtSFByTjN5MUQ3SjVxZmhOYWdjcDRpYmtTOVdsNHhxMjFQVjVKSlV4ZWx3akYwTmU4X3ItS1IweDZfUUJmY0xyNzNBY0oyaThQUGNSWXlLLUYwR0ZaUkV5ZVd4Tzd4MWI1SUk1ejF3cVZKLVVJaGhvUks1NWE3d1Y0VXhPUXBXYW5MR3Q3UGoyaXhXMGNKUEdqN0hibzJDbzZ5RlhPdFRfNjhPenp1eW5ZTEpDWVc5blNJRkp2YXpxZWJ2aXp0dU5lM0kyX2RmWDlfWjlITUlXcjU3R0JwVGhaV29qQWhqV09mZWR0ajg0WVdkc1hVSTJkRkhOOXFVMFUwU2ZoejRfZy13d2pjLU1TRFpDQjZtZHdYVlJQek1aS2hkNlJDVlVWUdIB0gJBVV95cUxNc2dYYU9RdGVXb2hBM0ZORy1CcjdHUDV1RkRsdjJfUnhIU3M3SWlhZTFtSFByTjN5MUQ3SjVxZmhOYWdjcDRpYmtTOVdsNHhxMjFQVjVKSlV4ZWx3akYwTmU4X3ItS1IweDZfUUJmY0xyNzNBY0oyaThQUGNSWXlLLUYwR0ZaUkV5ZVd4Tzd4MWI1SUk1ejF3cVZKLVVJaGhvUks1NWE3d1Y0VXhPUXBXYW5MR3Q3UGoyaXhXMGNKUEdqN0hibzJDbzZ5RlhPdFRfNjhPenp1eW5ZTEpDWVc5blNJRkp2YXpxZWJ2aXp0dU5lM0kyX2RmWDlfWjlITUlXcjU3R0JwVGhaV29qQWhqV09mZWR0ajg0WVdkc1hVSTJkRkhOOXFVMFUwU2ZoejRfZy13d2pjLU1TRFpDQjZtZHdYVlJQek1aS2hkNlJDVlVWUQ?oc=5&hl=it&gl=IT&ceid=IT:it",
       "address": "Milano",
       "lat": null,
       "lon": null,
@@ -4071,6 +4111,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "cd062445ce068cd6",
+      "name": "a piazzale Lotto il Punto di informazione Gofit per il",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-22",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-22T21:57:28+00:00",
+      "source": "MilanoToday",
+      "title": "Apre a piazzale Lotto il Punto di informazione Gofit per il nuovo Lido di Milano - MilanoToday",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0lENWlEbDJfUzMxS005UDlRWFJFb0NaZXBxdHkzWmNHUGN6Uk1CWnZTVmFFNFBkM255eHJUN1paQXJ2YVpLREtYRUNvME5mQUdzRVlWdlY4Nlh2a2FLX29sbFNmWWE2TjRDSHNtbW9DZWlvSFUwZjRZSWRXTHF2WlFwcS0?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que a piazzale Lotto il Punto di informazione Gofit per il es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "7642316eae635720",
