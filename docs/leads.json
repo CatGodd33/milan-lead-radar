@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:48:22+00:00",
+  "updated_at": "2026-12-23T21:56:11+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -136,8 +136,8 @@
       "title": "Nuova enoteca con piccola cucina",
       "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
       "address": "Via Pioppette 3, Milano",
-      "lat": 45.4579831,
-      "lon": 9.1813918,
+      "lat": 45.4576103,
+      "lon": 9.1815916,
       "emails": [],
       "phones": [],
       "instagram": [],
@@ -161,8 +161,8 @@
       "title": "I Fruttini arrivano a Milano",
       "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
       "address": "Via Mercato 30, Milano",
-      "lat": 45.4715215,
-      "lon": 9.1840827,
+      "lat": 45.4707892,
+      "lon": 9.1844383,
       "emails": [],
       "phones": [],
       "instagram": [
@@ -751,8 +751,8 @@
       "title": "Nuova trattoria in Porta Romana",
       "url": "https://www.trattoriatina.it/",
       "address": "Via Altaguardia 16, Milano",
-      "lat": 45.4490086,
-      "lon": 9.2000489,
+      "lat": 45.4502387,
+      "lon": 9.1996247,
       "emails": [
         "info@trattoriatina.it"
       ],
@@ -6807,6 +6807,45 @@
         "señal explícita de apertura"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "b6c7de8a665e726e",
+      "name": "supermercato nella metro di Milano",
+      "category": "Otro negocio local",
+      "score": 48,
+      "published": "2026-12-18",
+      "article_age_days": 5,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-23T21:56:11+00:00",
+      "source": "MilanoToday",
+      "title": "Apre un supermercato nella metro di Milano: il primo CraiGo! a Porta Venezia (e non sarà l'unico) - MilanoToday",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNTBiQzBDdExvbmlIOTA4YnB5a2cxaXl4NklEdF9uVUNrcTFVRE1nVno3WFdNdFNpdjdaQUtyREFselZEOTdkbGNDMmI4a1c0ek13NFVlUnNQTTJyd0lWWmtfSndYSGVubHl5R3NhdzBlOGtVcUMyUlc4Vkt3aV81eURFNDFmY0VqVDNLODZjV2FhcVM2bFRseEx4Yw?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "Milano",
+      "lat": null,
+      "lon": null,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que supermercato nella metro di Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en los últimos 5 días",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "18b53facdf9c14eb",
