@@ -748,8 +748,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4502387,
-    "lon": 9.1996247,
+    "lat": 45.4490086,
+    "lon": 9.2000489,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -4108,6 +4108,45 @@
       "sector ideal: bar / cafeteria"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "6d047b86158ad93b",
+    "name": "sotto le Feste si chiama Furia e serve carne di cavallo",
+    "category": "Otro negocio local",
+    "score": 55,
+    "published": "2026-12-24",
+    "article_age_days": 0,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2026-12-24T21:59:19+00:00",
+    "source": "CiboToday",
+    "title": "Il nuovo bistrot di Milano che apre sotto le Feste si chiama Furia e serve carne di cavallo - CiboToday",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5ZFY2U1RzbWdoaGxSeGdqcUJoN0xiUWxUNHFFeUFqVkIzMGEwMlFHeVJNT0x2M0x4eUo4aVJCYnVVVVJfeXd0V01hdTVuRUVWWl9UY3JRZEFaWVYxa3NablZad2M1SGtLbHFzOEJn0gFuQVVfeXFMT0NsTDVMWmVjNHZfODJETnJSRWttTUpXSEtQUHY1R0VjUXhQYUpaV1Z3Qk9GczhvSXJnelVHa2FiakhVMkN2T0NlMzc2bEFWb0Z1LWdJWk83elAwQjQ2Y08waTlfRjdXWTUxd3VFR2c?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que sotto le Feste si chiama Furia e serve carne di cavallo es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "cd062445ce068cd6",
