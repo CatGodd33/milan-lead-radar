@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891391,
-    "lon": 9.1868221,
+    "lat": 45.4891995,
+    "lon": 9.1864028,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -158,8 +158,8 @@
     "title": "I Fruttini arrivano a Milano",
     "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
     "address": "Via Mercato 30, Milano",
-    "lat": 45.4707892,
-    "lon": 9.1844383,
+    "lat": 45.4715215,
+    "lon": 9.1840827,
     "emails": [],
     "phones": [],
     "instagram": [
@@ -6485,6 +6485,45 @@
       "puntuación comercial insuficiente",
       "fecha de apertura no confirmada",
       "evidencia de apertura débil",
+      "sector sin encaje claro"
+    ]
+  },
+  {
+    "id": "853a2d02e37b46ce",
+    "name": "a Milano",
+    "category": "Otro negocio local",
+    "score": 50,
+    "published": "2026-12-17",
+    "article_age_days": 7,
+    "opening_age_days": 7,
+    "opening_recency": "apertura asociada a la noticia reciente",
+    "opening_confidence": "media",
+    "found_at": "2026-12-24T13:52:38+00:00",
+    "source": "Foodweb",
+    "title": "Crai e ReStore lanciano Craigo! Il convenience retail debutta a Milano - Foodweb",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVl0anB4Ymc5RFVncUZiZkFEejFlWTd1cDIyUkNzUFJrcHctdGU2LTc0Tkk2QVlTQndCQ1RmU0ZYRDVIV2NLX0phMjhRZ0ZrYjUyZzdkUFpXdWd6ZjJJbjlqUDM2cHR2LWl6NE1uUFVoYXp6RGRYTU5PbVJ4dTFERlZkalRrSm0zLXVEX0g0RTljTnQxMGlKd1k5MklORnhrbmc0?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que a Milano es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia de las últimas dos semanas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional",
+      "apertura asociada a la noticia reciente"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "noticia demasiado antigua",
       "sector sin encaje claro"
     ]
   },
