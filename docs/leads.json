@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T20:53:27+00:00",
+  "updated_at": "2026-12-27T13:15:48+00:00",
   "city": "Milano",
   "leads": [
     {
@@ -161,8 +161,8 @@
       "title": "I Fruttini arrivano a Milano",
       "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
       "address": "Via Mercato 30, Milano",
-      "lat": 45.4707892,
-      "lon": 9.1844383,
+      "lat": 45.4715215,
+      "lon": 9.1840827,
       "emails": [],
       "phones": [],
       "instagram": [
@@ -4111,6 +4111,45 @@
         "sector ideal: bar / cafeteria"
       ],
       "status": "Nuevo"
+    },
+    {
+      "id": "2924b80d66d80c44",
+      "name": "Da via Paolo Sarpi di Milano a via Manzoni di Cantù",
+      "category": "Otro negocio local",
+      "score": 55,
+      "published": "2026-12-27",
+      "article_age_days": 0,
+      "opening_age_days": null,
+      "opening_recency": "fecha de apertura no confirmada",
+      "opening_confidence": "baja",
+      "found_at": "2026-12-27T13:15:48+00:00",
+      "source": "QuiComo",
+      "title": "Da via Paolo Sarpi di Milano a via Manzoni di Cantù: un nuovo grande negozio di vestiti e casalinghi, aperto anche la domenica - QuiComo",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX1FNLUxJMWcwOTNVQm02UXZjbUU4d254RkhvUnF2MlZMNGIxVk1ZVkg5ZFozRDlLZDRvazNueXctS0NEZUlYMENJQW9qYzdsVGFuLVh3cFZIQ0xBbDdjbU1mRW9peENKMFVrWk1nRjZqbERQSU5KdmJJSVRwa3BCdEIweUx0dThMZHNZVk10aHE?oc=5&hl=it&gl=IT&ceid=IT:it",
+      "address": "via Paolo Sarpi di Milano",
+      "lat": 45.4814628,
+      "lon": 9.1768835,
+      "emails": [],
+      "phones": [],
+      "instagram": [],
+      "recommended_service": "web rápida + fidelización digital",
+      "matched_services": [
+        "web profesional"
+      ],
+      "opener": "He visto que Da via Paolo Sarpi di Milano a via Manzoni di Cantù es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+      "reasons": [
+        "noticia publicada en las últimas 48 horas",
+        "señal explícita de apertura",
+        "encaje comercial alto para web profesional"
+      ],
+      "status": "Nuevo",
+      "alert_eligible": false,
+      "alert_notes": [
+        "puntuación comercial insuficiente",
+        "fecha de apertura no confirmada",
+        "evidencia de apertura débil",
+        "sector sin encaje claro"
+      ]
     },
     {
       "id": "6d047b86158ad93b",
