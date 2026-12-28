@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891995,
-    "lon": 9.1864028,
+    "lat": null,
+    "lon": null,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -73,8 +73,8 @@
     "title": "Inaugurazione DA WOK",
     "url": "https://dept184milano.com/events/inaugurazione-da-wok",
     "address": "Via Varesina 184, Milano",
-    "lat": 45.5040473,
-    "lon": 9.13816,
+    "lat": null,
+    "lon": null,
     "emails": [
       "ciao@department184.com"
     ],
@@ -133,8 +133,8 @@
     "title": "Nuova enoteca con piccola cucina",
     "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
     "address": "Via Pioppette 3, Milano",
-    "lat": 45.4576103,
-    "lon": 9.1815916,
+    "lat": null,
+    "lon": null,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -158,8 +158,8 @@
     "title": "I Fruttini arrivano a Milano",
     "url": "https://www.ilgiornale.it/news/retrogusto/i-fruttini-di-lancusi-arrivano-milano-matteo-2534845.html",
     "address": "Via Mercato 30, Milano",
-    "lat": 45.4707892,
-    "lon": 9.1844383,
+    "lat": null,
+    "lon": null,
     "emails": [],
     "phones": [],
     "instagram": [
@@ -185,8 +185,8 @@
     "title": "Grand opening a Brera",
     "url": "https://space.skinofangel.com/home-it",
     "address": "Via della Moscova 10, Milano",
-    "lat": 45.475756,
-    "lon": 9.1952543,
+    "lat": null,
+    "lon": null,
     "emails": [
       "soaspace@skinofangel.com"
     ],
@@ -212,8 +212,8 @@
     "title": "Prima apertura fuori dalla Romagna",
     "url": "https://casamadie.it/",
     "address": "Via Giuseppe Meda 11, Milano",
-    "lat": 45.4454411,
-    "lon": 9.1793881,
+    "lat": null,
+    "lon": null,
     "emails": [
       "info@casamadie.it"
     ],
@@ -748,8 +748,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4502387,
-    "lon": 9.1996247,
+    "lat": null,
+    "lon": null,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -2829,8 +2829,8 @@
     "title": "Restaurant & cocktail bar nel Certosa District",
     "url": "https://nomadmilano.com/",
     "address": "Via Varesina 184, Milano",
-    "lat": 45.5040473,
-    "lon": 9.13816,
+    "lat": null,
+    "lon": null,
     "emails": [],
     "phones": [
       "+39 375 857 1600"
