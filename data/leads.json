@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891995,
-    "lon": 9.1864028,
+    "lat": 45.4891391,
+    "lon": 9.1868221,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -133,8 +133,8 @@
     "title": "Nuova enoteca con piccola cucina",
     "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
     "address": "Via Pioppette 3, Milano",
-    "lat": 45.4576103,
-    "lon": 9.1815916,
+    "lat": 45.4579831,
+    "lon": 9.1813918,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -748,8 +748,8 @@
     "title": "Nuova trattoria in Porta Romana",
     "url": "https://www.trattoriatina.it/",
     "address": "Via Altaguardia 16, Milano",
-    "lat": 45.4502387,
-    "lon": 9.1996247,
+    "lat": 45.4490086,
+    "lon": 9.2000489,
     "emails": [
       "info@trattoriatina.it"
     ],
@@ -4186,6 +4186,43 @@
       "sector ideal: bar / cafeteria"
     ],
     "status": "Nuevo"
+  },
+  {
+    "id": "20f75273fcfffcad",
+    "name": "Milano intitola un passaggio pedonale a Giulio Regeni",
+    "category": "Otro negocio local",
+    "score": 55,
+    "published": "2027-01-01",
+    "article_age_days": 0,
+    "opening_age_days": -14,
+    "opening_recency": "fecha de apertura detectada: 2027-01-15",
+    "opening_confidence": "alta",
+    "found_at": "2027-01-01T14:57:16+00:00",
+    "source": "Il Gazzettino Metropolitano",
+    "title": "Milano intitola un passaggio pedonale a Giulio Regeni: inaugurazione il 15 gennaio - - Il Gazzettino Metropolitano",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93dzRNZVFqTHBRZ1l4RXVlRmEyR05JVHRtUHdFdlNiOThLb0d1WkJLR2owVVJULWlteGc5OHYtcnhDaF9LR0dUUDRzM0QycnU4cHJ4b3pRYlZ4TFNoTEU5RGRVR0RtVnBLUHVpVzMtR29SdTkt?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que Milano intitola un passaggio pedonale a Giulio Regeni es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "sector sin encaje claro"
+    ]
   },
   {
     "id": "2924b80d66d80c44",
