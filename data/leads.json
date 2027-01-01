@@ -48,8 +48,8 @@
     "title": "Prima bottega no e low alcohol di Milano",
     "url": "https://www.gamberorosso.it/notizie/rubriche/nuove-aperture/a-milano-ha-aperto-unenoteca-dove-il-vino-non-e-protagonista-e-si-beve-quasi-tutto-senza-alcol/",
     "address": "Via Porro Lambertenghi, Milano",
-    "lat": 45.4891391,
-    "lon": 9.1868221,
+    "lat": 45.4891995,
+    "lon": 9.1864028,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -133,8 +133,8 @@
     "title": "Nuova enoteca con piccola cucina",
     "url": "https://vivimilano.corriere.it/locali/enoteche-locali/burbero/",
     "address": "Via Pioppette 3, Milano",
-    "lat": 45.4579831,
-    "lon": 9.1813918,
+    "lat": 45.4576103,
+    "lon": 9.1815916,
     "emails": [],
     "phones": [],
     "instagram": [],
@@ -4221,6 +4221,45 @@
     "alert_eligible": false,
     "alert_notes": [
       "puntuación comercial insuficiente",
+      "sector sin encaje claro"
+    ]
+  },
+  {
+    "id": "3ad0334e9176acda",
+    "name": "Nuove aperture. I ristoranti da provare a Milano a genn",
+    "category": "Otro negocio local",
+    "score": 55,
+    "published": "2027-01-01",
+    "article_age_days": 0,
+    "opening_age_days": null,
+    "opening_recency": "fecha de apertura no confirmada",
+    "opening_confidence": "baja",
+    "found_at": "2027-01-01T22:45:17+00:00",
+    "source": "CiboToday",
+    "title": "Nuove aperture. I ristoranti da provare a Milano a gennaio 2027 - CiboToday",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVUt0Yjk5Q0N6NFE5UG9WUkx2c3l4ajd3RmpDQ3FUV0pvZ3NQUzFTNnFMV1psOXZGbXYwTTJta1BqUjZqT3Y4Yi1IMEJOdVhtaDU0b3Z2dGp1ZFM0akJGMkNfMEVVVUtRYm1RQnh2VDhESTI5bkJZMW9LN2hORG5QcmNubnpYRDNf0gGIAUFVX3lxTE90b3pqRWJYbjM3T0FGZVd4QnY4VlhraVZ0dENkWjhfYnF2aERHYlA3UUtidTlZSVhiMlR5eFNfNm9wZEJDamdoWTgzMDFiUmNkai1PNk5kZlJaQVdTbXJXZkZfdG5FdXB3RE9nc1hWb1BIbVNiY3dKX1V2YTdlMldEWC02ZkgzTGo?oc=5&hl=it&gl=IT&ceid=IT:it",
+    "address": "Milano",
+    "lat": null,
+    "lon": null,
+    "emails": [],
+    "phones": [],
+    "instagram": [],
+    "recommended_service": "web rápida + fidelización digital",
+    "matched_services": [
+      "web profesional"
+    ],
+    "opener": "He visto que Nuove aperture. I ristoranti da provare a Milano a genn es una actividad nueva en Milán. He preparado una idea concreta para ayudaros a captar y hacer volver clientes desde las primeras semanas.",
+    "reasons": [
+      "noticia publicada en las últimas 48 horas",
+      "señal explícita de apertura",
+      "encaje comercial alto para web profesional"
+    ],
+    "status": "Nuevo",
+    "alert_eligible": false,
+    "alert_notes": [
+      "puntuación comercial insuficiente",
+      "fecha de apertura no confirmada",
+      "evidencia de apertura débil",
       "sector sin encaje claro"
     ]
   },
